@@ -12,7 +12,7 @@ Open-Reference Governance Repositories
 
 • enterprise-ai-governance-toolkit — Sanitized enterprise templates for AI Use-Case Intake Registries, ISO/IEC 42005 Algorithmic Impact Assessments, and ISO/IEC 42001 System FactSheets.
 • agentic-runtime-guardrails-mcp — Technical specifications for Model Context Protocol (MCP) allowlisting, Zero-Standing Privilege NHIs, and Human-in-the-Loop (HITL) escalation SOPs.
-• eu-ai-act-nist-rmf-crosswalks (Deploying Next) — Regulatory-to-control crosswalks and quantitative risk-tiering matrices.
+• eu-ai-act-nist-rmf-crosswalks — Regulatory-to-control crosswalks and quantitative risk-tiering matrices.
 
 Credentials & Executive Education
 
